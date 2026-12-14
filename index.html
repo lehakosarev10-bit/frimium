@@ -58,6 +58,15 @@
       font-size: 0.85rem;
     }
 
+    .section-title {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 28px 0 12px;
+      font-weight: 600;
+    }
+
     .cards {
       display: flex;
       flex-direction: column;
@@ -90,6 +99,61 @@
       font-size: 0.95rem;
       line-height: 1.45;
     }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .spec-item {
+      background-color: #1f1f1f;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+    }
+
+    .spec-label {
+      color: var(--text-muted);
+      display: block;
+      font-size: 0.78rem;
+    }
+
+    .spec-val {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .records-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .records-list li {
+      background-color: #1f1f1f;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .record-name {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .record-meta {
+      color: var(--accent);
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body>
@@ -100,42 +164,170 @@
       <p class="meta">Бердский радиозавод · Выпускался с 1979 года</p>
     </header>
 
+    <div class="section-title">Узлы и характеристики</div>
     <section class="cards">
       <article class="card">
         <h2 class="card-title">ЭПУ Unitra G-602 <span class="card-year">1979</span></h2>
         <p class="card-desc">
-          Польское электропроигрывающее устройство с пассиковым приводом, автостопом и магнитоэлектрической головкой GZM-105 — основа чистого аналогового звука.
+          Польское электропроигрывающее устройство с пассиковым приводом, микролифтом, автостопом и магнитоэлектрической головкой GZM-105.
         </p>
+        <div class="specs-grid">
+          <div class="spec-item">
+            <span class="spec-label">Скорости вращения</span>
+            <span class="spec-val">33,33 и 45,11 об/мин</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Коэфф. детонации</span>
+            <span class="spec-val">≤ 0,15 %</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Полоса частот ЭПУ</span>
+            <span class="spec-val">31,5 – 18 000 Гц</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Прижимная сила</span>
+            <span class="spec-val">1,5 – 2,0 г</span>
+          </div>
+        </div>
       </article>
 
       <article class="card">
-        <h2 class="card-title">Кассетная дека <span class="card-year">1979</span></h2>
+        <h2 class="card-title">Кассетная панель <span class="card-year">МЭК-I</span></h2>
         <p class="card-desc">
-          Встроенный магнитофонный блок с системой шумопонижения, автостопом и раздельной регулировкой уровня записи по каналам для лент типа МЭК-I.
+          Встроенная дека под компакт-кассеты МК-60/МК-90 с системой шумопонижения, автостопом и раздельной регулировкой уровня записи.
         </p>
+        <div class="specs-grid">
+          <div class="spec-item">
+            <span class="spec-label">Скорость ленты</span>
+            <span class="spec-val">4,76 см/с</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Полоса частот деки</span>
+            <span class="spec-val">63 – 10 000 Гц</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Коэфф. детонации</span>
+            <span class="spec-val">≤ 0,35 %</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Шум с ШП</span>
+            <span class="spec-val">−50 дБ</span>
+          </div>
+        </div>
       </article>
 
       <article class="card">
-        <h2 class="card-title">Усилитель 2×10 Вт <span class="card-year">63–18 000 Гц</span></h2>
+        <h2 class="card-title">Усилительный тракт <span class="card-year">2×10 Вт</span></h2>
         <p class="card-desc">
-          Тёплый транзисторный тракт с регуляторами тембра по низким и высоким частотам, фильтром ВЧ и выходом на наушники.
+          Стереофонический транзисторный усилитель с тонкомпенсацией, фильтром высоких частот и стрелочными индикаторами уровня сигнала.
         </p>
+        <div class="specs-grid">
+          <div class="spec-item">
+            <span class="spec-label">Номинальная мощность</span>
+            <span class="spec-val">2 × 10 Вт (4 Ом)</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Максимальная мощность</span>
+            <span class="spec-val">2 × 20 Вт</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Регулировка тембра</span>
+            <span class="spec-val">±10 дБ (НЧ / ВЧ)</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">КНИ на 1000 Гц</span>
+            <span class="spec-val">≤ 0,7 %</span>
+          </div>
+        </div>
       </article>
 
       <article class="card">
         <h2 class="card-title">Акустика 15АС-404 <span class="card-year">2×8 кг</span></h2>
         <p class="card-desc">
-          Двухполосные колонки закрытого типа с бумажными динамиками, выдающие мягкую и объёмную сцену для винила и магнитной ленты.
+          Штатные двухполосные колонки закрытого типа на динамиках 25ГД-26Б и 3ГД-31 с фанерным корпусом в шпоне.
         </p>
+        <div class="specs-grid">
+          <div class="spec-item">
+            <span class="spec-label">Диапазон АС</span>
+            <span class="spec-val">63 – 18 000 Гц</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Сопротивление</span>
+            <span class="spec-val">4 Ом</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Габариты одной АС</span>
+            <span class="spec-val">420×250×190 мм</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Масса комплекта АС</span>
+            <span class="spec-val">16 кг</span>
+          </div>
+        </div>
       </article>
 
       <article class="card">
-        <h2 class="card-title">Корпус из шпона и металла <span class="card-year">19 кг</span></h2>
+        <h2 class="card-title">Корпус и питание <span class="card-year">19 кг</span></h2>
         <p class="card-desc">
-          Монументальный горизонтальный силуэт с дымчатой пылезащитной крышкой и стрелочными индикаторами уровня сигнала.
+          Горизонтальный корпус из дерева и металла с тонированной оргстеклянной крышкой и встроенным блоком питания.
         </p>
+        <div class="specs-grid">
+          <div class="spec-item">
+            <span class="spec-label">Габариты блока</span>
+            <span class="spec-val">610×420×210 мм</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Потребляемая мощность</span>
+            <span class="spec-val">до 95 Вт</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Питание от сети</span>
+            <span class="spec-val">220 В, 50 Гц</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Цена в СССР</span>
+            <span class="spec-val">540 – 570 руб.</span>
+          </div>
+        </div>
       </article>
     </section>
-  </main>
-</body>
-</html>
+
+    <div class="section-title">Фонотека стенда (пример)</div>
+    <section class="cards">
+      <article class="card">
+        <h2 class="card-title">Пластинки в коллекции <span class="card-year">Винил</span></h2>
+        <p class="card-desc">
+          Примеры грампластинок, которые можно крутить на этом экспонате:
+        </p>
+
+        <!-- =========================================================
+             ИНСТРУКЦИЯ: КАК ВРУЧНУЮ ДОБАВИТЬ СВОИ ПЛАСТИНКИ В КОДЕ
+             Скопируйте один блок <li>...</li> ниже и вставьте внутрь
+             списка <ul class="records-list">.
+             Поменяйте название внутри <span class="record-name">
+             и год/лейбл внутри <span class="record-meta">.
+             ========================================================= -->
+        <ul class="records-list">
+          <li>
+            <span class="record-name">Кино — «Группа крови»</span>
+            <span class="record-meta">Мелодия · 1991</span>
+          </li>
+          <li>
+            <span class="record-name">Зодиак — «Диско альянс»</span>
+            <span class="record-meta">Мелодия · 1980</span>
+          </li>
+          <li>
+            <span class="record-name">Pink Floyd — «The Dark Side of the Moon»</span>
+            <span class="record-meta">Harvest · 1973</span>
+          </li>
+          <li>
+            <span class="record-name">Алла Пугачёва — «Зеркало души»</span>
+            <span class="record-meta">Мелодия · 1978</span>
+            ### Что добавлено в код
+*   **Расширенные характеристики:** в каждую карточку добавлена компактная сетка с точными техническими значениями (скорости, детонация, КНИ, сопротивление, мощность, габариты, цена в СССР).
+*   **Блок с примером пластинок:** внизу страницы добавлена карточка «Фонотека стенда (пример)» с 4 примерными пластинками в том же стиле.
+*   **Удобное ручное редактирование:** прямо над списком `<ul>` в HTML оставлен понятный комментарий с шаблоном — достаточно скопировать строку `<li>...</li>` и вписать название и год своей пластинки.
+
+<FollowUp>
+Нужно ли сделать так, чтобы пластинки можно было добавлять **прямо на самой странице через форму** (с сохранением в браузере), или удобнее редактировать **напрямую в HTML-файле**?
+</FollowUp>
