@@ -1,3 +1,141 @@
-<html>
-<h1> yyy </h1>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вега-117-стерео — Экспонат</title>
+  <style>
+    :root {
+      --bg-color: #0d0d0d;
+      --card-bg: #171717;
+      --accent: #38bdf8;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border-radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      padding: 24px 16px 48px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 600px;
+    }
+
+    header {
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      color: var(--accent);
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+
+    .meta {
+      color: #6b7280;
+      font-size: 0.85rem;
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: var(--border-radius);
+      border-left: 4px solid var(--accent);
+      padding: 16px 18px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .card-year {
+      color: var(--accent);
+      font-weight: 600;
+      margin-left: 6px;
+    }
+
+    .card-desc {
+      color: #d1d5db;
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Вега-117-стерео</h1>
+      <p class="subtitle">Экспонат музея советской аудиотехники · «Музыкальный комбайн эпохи»</p>
+      <p class="meta">Бердский радиозавод · Выпускался с 1979 года</p>
+    </header>
+
+    <section class="cards">
+      <article class="card">
+        <h2 class="card-title">ЭПУ Unitra G-602 <span class="card-year">1979</span></h2>
+        <p class="card-desc">
+          Польское электропроигрывающее устройство с пассиковым приводом, автостопом и магнитоэлектрической головкой GZM-105 — основа чистого аналогового звука.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Кассетная дека <span class="card-year">1979</span></h2>
+        <p class="card-desc">
+          Встроенный магнитофонный блок с системой шумопонижения, автостопом и раздельной регулировкой уровня записи по каналам для лент типа МЭК-I.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Усилитель 2×10 Вт <span class="card-year">63–18 000 Гц</span></h2>
+        <p class="card-desc">
+          Тёплый транзисторный тракт с регуляторами тембра по низким и высоким частотам, фильтром ВЧ и выходом на наушники.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Акустика 15АС-404 <span class="card-year">2×8 кг</span></h2>
+        <p class="card-desc">
+          Двухполосные колонки закрытого типа с бумажными динамиками, выдающие мягкую и объёмную сцену для винила и магнитной ленты.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Корпус из шпона и металла <span class="card-year">19 кг</span></h2>
+        <p class="card-desc">
+          Монументальный горизонтальный силуэт с дымчатой пылезащитной крышкой и стрелочными индикаторами уровня сигнала.
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
 </html>
